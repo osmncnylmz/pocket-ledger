@@ -1,5 +1,8 @@
 # Pocket Ledger
 
+[![CI](https://github.com/osmncnylmz/pocket-ledger/actions/workflows/ci.yml/badge.svg)](https://github.com/osmncnylmz/pocket-ledger/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 An offline-first expense tracker built with Flutter and drift. No account, no
 server: the SQLite file on the device is the only copy of your data, and the
 Android manifest asks for no `INTERNET` permission.
@@ -123,4 +126,4 @@ dart run drift_dev schema generate drift_schemas/ test/generated/schema/
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE).
